@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deccan College Post-Graduate & Research Institute, Pune — Archaeology & Heritage Research</title>
+  <meta name="description" content="Deccan College Post-Graduate and Research Institute, Pune. India's premier institution for Archaeology, Ancient Indian History, Linguistics, Sanskrit Lexicography, Heritage Conservation and Museum Studies." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Marcellus&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%234E342E'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23C9A227' font-family='serif'%3E%E0%A4%A6%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- ============ SCROLL PROGRESS + DEPTH GAUGE ============ -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <aside class="depth-gauge" id="depthGauge" aria-hidden="true">
+    <span class="depth-gauge__label">STRATUM</span>
+    <span class="depth-gauge__value" id="depthValue">00</span>
+    <span class="depth-gauge__unit" id="depthName">surface</span>
+    <div class="depth-gauge__track"><div class="depth-gauge__fill" id="depthFill"></div></div>
+  </aside>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="brand" aria-label="Deccan College home">
+        <span class="brand__seal" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="42" height="42">
+            <circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="1.4"/>
+            <circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-width="0.8" opacity="0.5"/>
+            <path d="M24 8 L28 20 L40 20 L30 28 L34 40 L24 32 L14 40 L18 28 L8 20 L20 20 Z" fill="currentColor" opacity="0.9"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Deccan College</span>
+          <span class="brand__tag">Post-Graduate & Research Institute · Pune</span>
+        </span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about">Legacy</a>
+        <a href="#departments">Departments</a>
+        <a href="#research">Research</a>
+        <a href="#museum">Museum</a>
+        <a href="#programs">Programs</a>
+        <a href="#heritage">Excavations</a>
+        <a href="#virtual">Virtual Heritage</a>
+        <a href="#admission" class="nav__cta">Admissions</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero__layer hero__layer--sky" data-parallax="0.15"></div>
+    <div class="hero__layer hero__layer--photo" data-parallax="0.32"
+         style="background-image:url('https://images.unsplash.com/photo-1608835291093-394b0c943a75?auto=format&fit=crop&w=1920&q=80')"></div>
+    <div class="hero__layer hero__layer--strata" data-parallax="0.5" aria-hidden="true"></div>
+    <div class="hero__vignette"></div>
+
+    <!-- floating archaeological glyphs -->
+    <div class="floaters" id="floaters" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <p class="eyebrow eyebrow--light reveal">Established 1821 · An Institution of Eminence in Heritage Research</p>
+      <h1 class="hero__title">
+        <span class="reveal" style="--d:.05s">Preserving the Past.</span>
+        <span class="reveal hero__title--gold" style="--d:.18s">Discovering the Future.</span>
+      </h1>
+      <p class="hero__sub reveal" style="--d:.3s">Deccan College Post-Graduate and Research Institute, Pune</p>
+      <p class="hero__desc reveal" style="--d:.4s">
+        A prestigious institution dedicated to archaeology, heritage conservation, linguistic
+        research and advanced academic studies — where the layers of India's civilisation are read,
+        recorded and returned to the world.
+      </p>
+      <div class="hero__actions reveal" style="--d:.5s">
+        <a href="#programs" class="btn btn--gold">Explore Programs</a>
+        <a href="#virtual" class="btn btn--ghost">
+          <span class="btn__play">▶</span> Virtual Campus Tour
+        </a>
+      </div>
+
+      <div class="hero__stats reveal" style="--d:.65s">
+        <div class="hstat">
+          <span class="hstat__num" data-count="204" data-suffix="">0</span>
+          <span class="hstat__label">Years of legacy</span>
+        </div>
+        <div class="hstat">
+          <span class="hstat__num" data-count="80" data-suffix="+">0</span>
+          <span class="hstat__label">Excavation sites</span>
+        </div>
+        <div class="hstat">
+          <span class="hstat__num" data-count="5000" data-suffix="+">0</span>
+          <span class="hstat__label">Publications</span>
+        </div>
+        <div class="hstat">
+          <span class="hstat__num" data-count="50" data-suffix="+">0</span>
+          <span class="hstat__label">Global partners</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll" aria-label="Scroll to begin the descent">
+      <span>Begin the descent</span>
+      <span class="hero__scroll-line"></span>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT / LEGACY ============ -->
+  <section class="section section--ivory" id="about">
+    <div class="strata-divider" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The Legacy</p>
+        <h2 class="section-title">Two centuries beneath the soil of scholarship</h2>
+        <p class="section-lead">
+          From the Hindoo College of 1821 to a Deemed University of national eminence, Deccan College
+          has shaped the study of India's deep past. It is one of the oldest institutions of modern
+          education in Asia, and the country's foremost centre for field archaeology and historical linguistics.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-cards">
+          <article class="hcard reveal">
+            <h3>Historical significance</h3>
+            <p>Home to India's first university department of Archaeology and the monumental
+               <em>Sanskrit Dictionary Project</em>, running continuously for over eight decades.</p>
+          </article>
+          <article class="hcard reveal" style="--d:.08s">
+            <h3>Research contributions</h3>
+            <p>Landmark excavations at Inamgaon, Nevasa, Bhimbetka-linked surveys and Chalcolithic
+               Deccan settlements that redrew the map of prehistoric India.</p>
+          </article>
+          <article class="hcard reveal" style="--d:.16s">
+            <h3>National & global recognition</h3>
+            <p>A Deemed-to-be University collaborating with the ASI, Smithsonian, Deccan field partners
+               and universities across Europe, Japan and North America.</p>
+          </article>
+        </div>
+
+        <!-- Stratigraphic timeline: reads downward, older = deeper -->
+        <div class="timeline" id="timeline">
+          <div class="timeline__spine" aria-hidden="true"></div>
+          <article class="tl reveal">
+            <span class="tl__year">1821</span>
+            <div class="tl__body">
+              <h4>Foundations laid</h4>
+              <p>Established as the Hindoo College, Pune — a cornerstone of modern learning in western India.</p>
+            </div>
+          </article>
+          <article class="tl reveal" style="--d:.06s">
+            <span class="tl__year">1864</span>
+            <div class="tl__body">
+              <h4>Deccan College named</h4>
+              <p>Reconstituted as Deccan College, its Gothic sandstone campus becoming a landmark of the city.</p>
+            </div>
+          </article>
+          <article class="tl reveal" style="--d:.12s">
+            <span class="tl__year">1939</span>
+            <div class="tl__body">
+              <h4>The Sanskrit Dictionary begins</h4>
+              <p>The Scriptorium opens — a lexicographic project of unmatched scale, still active today.</p>
+            </div>
+          </article>
+          <article class="tl reveal" style="--d:.18s">
+            <span class="tl__year">1961</span>
+            <div class="tl__body">
+              <h4>Inamgaon excavation</h4>
+              <p>Decades of fieldwork reveal a Chalcolithic farming society of the Deccan in extraordinary detail.</p>
+            </div>
+          </article>
+          <article class="tl reveal" style="--d:.24s">
+            <span class="tl__year">1994</span>
+            <div class="tl__body">
+              <h4>Deemed University status</h4>
+              <p>Recognised as a Deemed-to-be University, expanding doctoral and post-graduate research.</p>
+            </div>
+          </article>
+          <article class="tl reveal tl--now" style="--d:.3s">
+            <span class="tl__year">Today</span>
+            <div class="tl__body">
+              <h4>A living institute</h4>
+              <p>Field surveys, digital heritage archives and lexicography continuing across three continents.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DEPARTMENTS ============ -->
+  <section class="section section--brown" id="departments">
+    <div class="wrap">
+      <div class="section-head section-head--light">
+        <p class="eyebrow eyebrow--light">Academic Departments</p>
+        <h2 class="section-title">Seven disciplines, one continuous inquiry</h2>
+        <p class="section-lead">Each department is a working research unit — with its own field seasons,
+          laboratories and archives — not merely a teaching arm.</p>
+      </div>
+
+      <div class="dept-grid">
+        <!-- cards injected pattern kept in HTML for SEO + no-JS fallback -->
+        <article class="dept reveal">
+          <span class="dept__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 21l6-6m0 0l4-9 5 5-9 4m0 0l-1.5-1.5M14 4l6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3>Archaeology</h3>
+          <p>Prehistoric and protohistoric field archaeology, stratigraphy, dating science and material analysis.</p>
+          <a href="#research" class="dept__more">Learn more →</a>
+        </article>
+
+        <article class="dept reveal" style="--d:.06s">
+          <span class="dept__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 5h11a3 3 0 013 3v11H7a3 3 0 01-3-3V5z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 9h7M8 13h7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </span>
+          <h3>Ancient Indian History, Culture & Archaeology</h3>
+          <p>Interpreting inscriptions, iconography and settlement histories from the Deccan and beyond.</p>
+          <a href="#research" class="dept__more">Learn more →</a>
+        </article>
+
+        <article class="dept reveal" style="--d:.12s">
+          <span class="dept__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3v18M6 7c0-2 2-3 6-3M6 7c0 4 6 4 6 0M18 7c0-2-2-3-6-3M18 7c0 4-6 4-6 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </span>
+          <h3>Linguistics</h3>
+          <p>Descriptive, historical and computational linguistics with a focus on South Asian language families.</p>
+          <a href="#research" class="dept__more">Learn more →</a>
+        </article>
+
+        <article class="dept reveal" style="--d:.18s">
+          <span class="dept__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 4h13v16H6a2 2 0 01-2-2V4z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M17 4l3 3v13" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 8h6M8 12h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </span>
+          <h3>Sanskrit & Lexicography</h3>
+          <p>The Scriptorium — an encyclopaedic dictionary of Sanskrit on historical principles.</p>
+          <a href="#research" class="dept__more">Learn more →</a>
+        </article>
+
+        <article class="dept reveal" style="--d:.24s">
+          <span class="dept__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3l8 4v6c0 5-4 7-8 8-4-1-8-3-8-8V7l8-4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </span>
+          <h3>Heritage Conservation</h3>
+          <p>Preventive conservation, monument documentation and materials science for cultural property.</p>
+          <a href="#research" class="dept__more">Learn more →</a>
+        </article>
+
+        <article class="dept reveal" style="--d:.3s">
+          <span class="dept__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 20h18M5 20V9l7-4 7 4v11M9 20v-6h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </span>
+          <h3>Museum Studies</h3>
+          <p>Curation, interpretation and the ethics of collections, taught inside a working museum.</p>
+          <a href="#museum" class="dept__more">Learn more →</a>
+        </article>
+
+        <article class="dept reveal" style="--d:.36s">
+          <span class="dept__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </span>
+          <h3>Research Programs</h3>
+          <p>Interdisciplinary doctoral and post-doctoral research across all disciplines of the Institute.</p>
+          <a href="#programs" class="dept__more">Learn more →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ARCHAEOLOGICAL RESEARCH SHOWCASE ============ -->
+  <section class="section section--sand" id="research">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Field Archaeology</p>
+        <h2 class="section-title">Discoveries that rewrote the Deccan's prehistory</h2>
+        <p class="section-lead">Seven decades of excavation and survey, presented as a field record.
+          Select a plate to open the site archive.</p>
+      </div>
+
+      <!-- interactive dig timeline -->
+      <div class="dig-timeline" id="digTimeline">
+        <button class="dig" data-active="true">
+          <span class="dig__yr">1954</span><span class="dig__name">Nevasa</span>
+        </button>
+        <button class="dig"><span class="dig__yr">1961</span><span class="dig__name">Inamgaon</span></button>
+        <button class="dig"><span class="dig__yr">1970</span><span class="dig__name">Chandoli</span></button>
+        <button class="dig"><span class="dig__yr">1985</span><span class="dig__name">Walki</span></button>
+        <button class="dig"><span class="dig__yr">2001</span><span class="dig__name">Gilund survey</span></button>
+        <button class="dig"><span class="dig__yr">2019</span><span class="dig__name">Digital Deccan</span></button>
+      </div>
+      <div class="dig-detail" id="digDetail">
+        <h3 id="digTitle">Nevasa — the type-site of the Deccan</h3>
+        <p id="digText">Excavations on the Pravara river established a cultural sequence from the Lower
+          Palaeolithic through the historic period, giving Indian prehistory one of its first stratified benchmarks.</p>
+      </div>
+
+      <!-- masonry gallery -> lightbox -->
+      <div class="masonry" id="researchMasonry">
+        <figure class="mtile reveal" data-lb data-caption="Excavation trench, Chalcolithic layer">
+          <img loading="lazy" alt="Excavation trench" src="https://images.unsplash.com/photo-1599940824399-b87987ceb72a?auto=format&fit=crop&w=700&q=80"/>
+          <figcaption>Trench IV · Chalcolithic occupation</figcaption>
+        </figure>
+        <figure class="mtile mtile--tall reveal" style="--d:.06s" data-lb data-caption="Painted pottery in situ">
+          <img loading="lazy" alt="Ancient painted pottery" src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=700&q=80"/>
+          <figcaption>Malwa-ware, painted in situ</figcaption>
+        </figure>
+        <figure class="mtile reveal" style="--d:.12s" data-lb data-caption="Stone inscription rubbing">
+          <img loading="lazy" alt="Stone inscription" src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=700&q=80"/>
+          <figcaption>Estampage of a Brahmi record</figcaption>
+        </figure>
+        <figure class="mtile mtile--wide reveal" style="--d:.18s" data-lb data-caption="Field survey, Deccan plateau">
+          <img loading="lazy" alt="Field survey landscape" src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1000&q=80"/>
+          <figcaption>Landscape survey · Bhima basin</figcaption>
+        </figure>
+        <figure class="mtile reveal" style="--d:.24s" data-lb data-caption="Bronze artifact, conserved">
+          <img loading="lazy" alt="Bronze artifact" src="https://images.unsplash.com/photo-1544967082-d9d25d867d66?auto=format&fit=crop&w=700&q=80"/>
+          <figcaption>Copper-bronze celt, post-conservation</figcaption>
+        </figure>
+        <figure class="mtile mtile--tall reveal" style="--d:.3s" data-lb data-caption="Manuscript folio">
+          <img loading="lazy" alt="Ancient manuscript" src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=80"/>
+          <figcaption>Palm-leaf folio · lexicography archive</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DIGITAL MUSEUM ============ -->
+  <section class="section section--charcoal" id="museum">
+    <div class="wrap">
+      <div class="section-head section-head--light">
+        <p class="eyebrow eyebrow--light">The Maratha History Museum · Digital Wing</p>
+        <h2 class="section-title">Walk the collection</h2>
+        <p class="section-lead">Drag or scroll horizontally through selected objects from the Institute's
+          reference collection. Each plate carries its catalogue note.</p>
+      </div>
+    </div>
+
+    <div class="museum-rail" id="museumRail" tabindex="0" aria-label="Museum collection, scroll horizontally">
+      <article class="relic">
+        <div class="relic__frame"><img loading="lazy" alt="Ancient pottery vessel" src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=640&q=80"/></div>
+        <div class="relic__meta"><span class="relic__cat">POT · 041</span><h4>Burnished grey vessel</h4><p>Chalcolithic · c. 1600 BCE · Inamgaon</p></div>
+      </article>
+      <article class="relic">
+        <div class="relic__frame"><img loading="lazy" alt="Ancient coins" src="https://images.unsplash.com/photo-1621112904887-419379ce6824?auto=format&fit=crop&w=640&q=80"/></div>
+        <div class="relic__meta"><span class="relic__cat">NUM · 118</span><h4>Punch-marked coins</h4><p>Silver · Mauryan period · Deccan hoard</p></div>
+      </article>
+      <article class="relic">
+        <div class="relic__frame"><img loading="lazy" alt="Ancient manuscript" src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=640&q=80"/></div>
+        <div class="relic__meta"><span class="relic__cat">MSS · 007</span><h4>Devanagari manuscript</h4><p>Paper · 18th c. · Lexicography source</p></div>
+      </article>
+      <article class="relic">
+        <div class="relic__frame"><img loading="lazy" alt="Stone sculpture" src="https://images.unsplash.com/photo-1602153833364-8e3f3f0b3f7c?auto=format&fit=crop&w=640&q=80"/></div>
+        <div class="relic__meta"><span class="relic__cat">SCP · 233</span><h4>Basalt figurine</h4><p>Early historic · western Deccan</p></div>
+      </article>
+      <article class="relic">
+        <div class="relic__frame"><img loading="lazy" alt="Excavation tools" src="https://images.unsplash.com/photo-1530209040646-8b48b1b5c9c8?auto=format&fit=crop&w=640&q=80"/></div>
+        <div class="relic__meta"><span class="relic__cat">TOL · 015</span><h4>Field excavation kit</h4><p>Trowel, brush, line-level · study collection</p></div>
+      </article>
+      <article class="relic">
+        <div class="relic__frame"><img loading="lazy" alt="Terracotta beads" src="https://images.unsplash.com/photo-1611854779393-1b2da9d400fe?auto=format&fit=crop&w=640&q=80"/></div>
+        <div class="relic__meta"><span class="relic__cat">BED · 302</span><h4>Terracotta & carnelian beads</h4><p>Ornament assemblage · protohistoric</p></div>
+      </article>
+    </div>
+    <div class="wrap"><p class="rail-hint">← drag to explore →</p></div>
+  </section>
+
+  <!-- ============ ACADEMIC PROGRAMS ============ -->
+  <section class="section section--ivory" id="programs">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Academic Programs</p>
+        <h2 class="section-title">Study where the discipline was founded</h2>
+        <p class="section-lead">Filter by track. Every programme includes supervised fieldwork or archival practice.</p>
+      </div>
+
+      <div class="filters" id="programFilters">
+        <button class="chip is-on" data-filter="all">All</button>
+        <button class="chip" data-filter="masters">Masters</button>
+        <button class="chip" data-filter="doctoral">Doctoral</button>
+        <button class="chip" data-filter="certificate">Certificate</button>
+        <button class="chip" data-filter="fellowship">Fellowships</button>
+      </div>
+
+      <div class="prog-grid" id="progGrid">
+        <article class="prog reveal" data-cat="masters">
+          <header class="prog__head">
+            <span class="prog__tag">M.A.</span>
+            <button class="prog__toggle" aria-expanded="false" aria-label="Expand details">+</button>
+          </header>
+          <h3>Ancient Indian History, Culture & Archaeology</h3>
+          <p class="prog__meta">2 years · full-time · one field season</p>
+          <div class="prog__detail">
+            <p>Core sequence in stratigraphy, epigraphy, numismatics and material culture, with a
+               compulsory excavation term and a dissertation from primary evidence.</p>
+            <ul><li>Field school at an active Deccan site</li><li>Museum cataloguing practicum</li><li>Eligibility: bachelor's degree, any discipline</li></ul>
+          </div>
+        </article>
+
+        <article class="prog reveal" style="--d:.06s" data-cat="masters">
+          <header class="prog__head"><span class="prog__tag">M.A.</span><button class="prog__toggle" aria-expanded="false" aria-label="Expand details">+</button></header>
+          <h3>Linguistics</h3>
+          <p class="prog__meta">2 years · full-time</p>
+          <div class="prog__detail">
+            <p>Phonology, morphology, historical and field linguistics with a South Asian emphasis and
+               a supervised documentation project.</p>
+            <ul><li>Language documentation fieldwork</li><li>Computational corpora lab</li><li>Eligibility: bachelor's degree</li></ul>
+          </div>
+        </article>
+
+        <article class="prog reveal" style="--d:.12s" data-cat="doctoral">
+          <header class="prog__head"><span class="prog__tag">Ph.D.</span><button class="prog__toggle" aria-expanded="false" aria-label="Expand details">+</button></header>
+          <h3>Doctoral Research — Archaeology</h3>
+          <p class="prog__meta">3–5 years · UGC-recognised</p>
+          <div class="prog__detail">
+            <p>Independent excavation- or survey-based research under faculty supervision, supported by
+               dating laboratories and the Institute's reference collections.</p>
+            <ul><li>Access to field seasons and labs</li><li>Coursework + comprehensive exam</li><li>Eligibility: master's + entrance/NET</li></ul>
+          </div>
+        </article>
+
+        <article class="prog reveal" style="--d:.18s" data-cat="doctoral">
+          <header class="prog__head"><span class="prog__tag">Ph.D.</span><button class="prog__toggle" aria-expanded="false" aria-label="Expand details">+</button></header>
+          <h3>Doctoral Research — Sanskrit Lexicography</h3>
+          <p class="prog__meta">3–5 years</p>
+          <div class="prog__detail">
+            <p>Research embedded in the Scriptorium, working on the historical Sanskrit dictionary and
+               allied manuscript studies.</p>
+            <ul><li>Scriptorium residency</li><li>Manuscript & palaeography training</li><li>Eligibility: master's in Sanskrit / allied field</li></ul>
+          </div>
+        </article>
+
+        <article class="prog reveal" style="--d:.24s" data-cat="certificate">
+          <header class="prog__head"><span class="prog__tag">Cert.</span><button class="prog__toggle" aria-expanded="false" aria-label="Expand details">+</button></header>
+          <h3>Certificate in Heritage Conservation</h3>
+          <p class="prog__meta">6 months · part-time</p>
+          <div class="prog__detail">
+            <p>Practical preventive conservation, condition documentation and monument recording for
+               working professionals and volunteers.</p>
+            <ul><li>Weekend lab sessions</li><li>Site documentation project</li><li>Eligibility: open, portfolio preferred</li></ul>
+          </div>
+        </article>
+
+        <article class="prog reveal" style="--d:.3s" data-cat="certificate">
+          <header class="prog__head"><span class="prog__tag">Cert.</span><button class="prog__toggle" aria-expanded="false" aria-label="Expand details">+</button></header>
+          <h3>Certificate in Museum Studies</h3>
+          <p class="prog__meta">6 months · part-time</p>
+          <div class="prog__detail">
+            <p>Curation, interpretation, collection management and exhibition design taught inside the
+               Institute's museum.</p>
+            <ul><li>Live exhibition brief</li><li>Collections handling</li><li>Eligibility: open</li></ul>
+          </div>
+        </article>
+
+        <article class="prog reveal" data-cat="fellowship">
+          <header class="prog__head"><span class="prog__tag">Fellow</span><button class="prog__toggle" aria-expanded="false" aria-label="Expand details">+</button></header>
+          <h3>Post-Doctoral Research Fellowship</h3>
+          <p class="prog__meta">1–2 years · funded</p>
+          <div class="prog__detail">
+            <p>Competitive fellowships for early-career scholars pursuing field or archival projects
+               aligned with the Institute's research clusters.</p>
+            <ul><li>Stipend & research grant</li><li>Fieldwork budget</li><li>Eligibility: Ph.D. awarded</li></ul>
+          </div>
+        </article>
+
+        <article class="prog reveal" style="--d:.06s" data-cat="fellowship">
+          <header class="prog__head"><span class="prog__tag">Fellow</span><button class="prog__toggle" aria-expanded="false" aria-label="Expand details">+</button></header>
+          <h3>Visiting Field Fellowship</h3>
+          <p class="prog__meta">3–6 months</p>
+          <div class="prog__detail">
+            <p>Short residencies for international scholars to join an active excavation and access the
+               Institute's archives and laboratories.</p>
+            <ul><li>Excavation placement</li><li>Archive access</li><li>Eligibility: doctoral candidates & above</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HERITAGE & EXCAVATION PROJECTS ============ -->
+  <section class="section section--brown" id="heritage">
+    <div class="wrap">
+      <div class="section-head section-head--light">
+        <p class="eyebrow eyebrow--light">Heritage & Excavation Projects</p>
+        <h2 class="section-title">Fieldwork across the subcontinent</h2>
+        <p class="section-lead">Active sites, surveys and documentation programmes. Select a marker to read the brief.</p>
+      </div>
+
+      <div class="map-block">
+        <div class="map" id="projectMap" role="group" aria-label="Project map of India">
+          <!-- stylised India silhouette + hotspots -->
+          <svg viewBox="0 0 400 460" class="map__svg" aria-hidden="true">
+            <path d="M150 20 L200 15 L230 45 L270 40 L300 70 L290 110 L320 150 L300 200
+                     L330 240 L300 300 L250 360 L215 430 L200 380 L180 320 L150 300
+                     L120 250 L90 210 L110 160 L90 120 L120 90 L110 55 Z"
+                  fill="rgba(215,204,200,0.10)" stroke="rgba(201,162,39,0.5)" stroke-width="1.4"/>
+          </svg>
+          <button class="pin" style="left:31%;top:56%" data-i="0" aria-label="Inamgaon"><span></span></button>
+          <button class="pin" style="left:34%;top:52%" data-i="1" aria-label="Nevasa"><span></span></button>
+          <button class="pin" style="left:44%;top:33%" data-i="2" aria-label="Gangetic survey"><span></span></button>
+          <button class="pin" style="left:57%;top:66%" data-i="3" aria-label="Coastal documentation"><span></span></button>
+          <button class="pin" style="left:40%;top:44%" data-i="4" aria-label="Central India survey"><span></span></button>
+        </div>
+
+        <div class="map-side">
+          <article class="project-card" id="projectCard">
+            <span class="project-card__kind">Excavation</span>
+            <h3 id="pcTitle">Inamgaon, Maharashtra</h3>
+            <p id="pcText">A completely excavated Chalcolithic village — houses, granaries, burials and a
+              reconstructed farming economy of the second millennium BCE.</p>
+            <p class="project-card__stat" id="pcStat">Seasons: 1968–1983 · Structures recorded: 130+</p>
+          </article>
+
+          <div class="mini-stats">
+            <div class="mini"><span class="mini__n" data-count="80" data-suffix="+">0</span><span class="mini__l">Sites investigated</span></div>
+            <div class="mini"><span class="mini__n" data-count="1200" data-suffix="+">0</span><span class="mini__l">Documented monuments</span></div>
+            <div class="mini"><span class="mini__n" data-count="35" data-suffix="+">0</span><span class="mini__l">Active surveys</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CAMPUS LIFE ============ -->
+  <section class="section section--ivory" id="campus">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Campus Life</p>
+        <h2 class="section-title">A working institute, not just a campus</h2>
+      </div>
+      <div class="campus-grid">
+        <a class="ctile ctile--lg reveal" data-lb data-caption="The heritage library">
+          <img loading="lazy" alt="University library" src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1000&q=80"/>
+          <span class="ctile__cap"><strong>Research Library</strong>Rare books, journals & manuscript facsimiles</span>
+        </a>
+        <a class="ctile reveal" style="--d:.06s" data-lb data-caption="Research laboratory">
+          <img loading="lazy" alt="Research laboratory" src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=700&q=80"/>
+          <span class="ctile__cap"><strong>Dating & Materials Labs</strong>Archaeometry and conservation science</span>
+        </a>
+        <a class="ctile reveal" style="--d:.12s" data-lb data-caption="Museum gallery">
+          <img loading="lazy" alt="Museum gallery" src="https://images.unsplash.com/photo-1554907984-15263bfd63bd?auto=format&fit=crop&w=700&q=80"/>
+          <span class="ctile__cap"><strong>Museum Galleries</strong>Teaching collection open to scholars</span>
+        </a>
+        <a class="ctile reveal" style="--d:.18s" data-lb data-caption="Academic conference">
+          <img loading="lazy" alt="Conference hall" src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=700&q=80"/>
+          <span class="ctile__cap"><strong>Conferences</strong>International symposia & seminars</span>
+        </a>
+        <a class="ctile ctile--wide reveal" style="--d:.24s" data-lb data-caption="Field workshop">
+          <img loading="lazy" alt="Field workshop" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=80"/>
+          <span class="ctile__cap"><strong>Workshops & Field Schools</strong>Hands-on training at active sites</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FACULTY ============ -->
+  <section class="section section--sand" id="faculty">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Faculty Excellence</p>
+        <h2 class="section-title">Scholars who work in the field</h2>
+      </div>
+      <div class="faculty-grid">
+        <article class="fac reveal">
+          <div class="fac__portrait"><img loading="lazy" alt="Portrait of a professor" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80"/></div>
+          <div class="fac__body">
+            <h3>Prof. A. Ranade</h3>
+            <p class="fac__role">Chair · Prehistoric Archaeology</p>
+            <p class="fac__int">Chalcolithic settlement systems · lithic technology</p>
+            <p class="fac__pub">140+ papers · 6 monographs · Padma-nominated fieldwork</p>
+          </div>
+        </article>
+        <article class="fac reveal" style="--d:.06s">
+          <div class="fac__portrait"><img loading="lazy" alt="Portrait of a professor" src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=500&q=80"/></div>
+          <div class="fac__body">
+            <h3>Dr. M. Kulkarni</h3>
+            <p class="fac__role">Professor · Historical Linguistics</p>
+            <p class="fac__int">Indo-Aryan phonology · language documentation</p>
+            <p class="fac__pub">90+ papers · UGC national award</p>
+          </div>
+        </article>
+        <article class="fac reveal" style="--d:.12s">
+          <div class="fac__portrait"><img loading="lazy" alt="Portrait of a professor" src="https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?auto=format&fit=crop&w=500&q=80"/></div>
+          <div class="fac__body">
+            <h3>Dr. S. Iyer</h3>
+            <p class="fac__role">Editor · Sanskrit Dictionary Project</p>
+            <p class="fac__int">Historical lexicography · manuscriptology</p>
+            <p class="fac__pub">Lead editor, 3 dictionary volumes</p>
+          </div>
+        </article>
+        <article class="fac reveal" style="--d:.18s">
+          <div class="fac__portrait"><img loading="lazy" alt="Portrait of a professor" src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?auto=format&fit=crop&w=500&q=80"/></div>
+          <div class="fac__body">
+            <h3>Prof. R. Deshmukh</h3>
+            <p class="fac__role">Professor · Heritage Conservation</p>
+            <p class="fac__int">Monument documentation · archaeometry</p>
+            <p class="fac__pub">ICOM fellow · 70+ conservation reports</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESEARCH PUBLICATIONS + ACHIEVEMENTS ============ -->
+  <section class="section section--charcoal" id="publications">
+    <div class="wrap">
+      <div class="section-head section-head--light">
+        <p class="eyebrow eyebrow--light">Research Output</p>
+        <h2 class="section-title">Two hundred years, measured in scholarship</h2>
+      </div>
+
+      <div class="counter-grid">
+        <div class="counter reveal"><span class="counter__n" data-count="5200" data-suffix="+">0</span><span class="counter__l">Publications</span></div>
+        <div class="counter reveal" style="--d:.06s"><span class="counter__n" data-count="41000" data-suffix="+">0</span><span class="counter__l">Citations</span></div>
+        <div class="counter reveal" style="--d:.12s"><span class="counter__n" data-count="210" data-suffix="+">0</span><span class="counter__l">Research projects</span></div>
+        <div class="counter reveal" style="--d:.18s"><span class="counter__n" data-count="50" data-suffix="+">0</span><span class="counter__l">International collaborations</span></div>
+      </div>
+
+      <div class="pub-grid">
+        <article class="pub reveal">
+          <span class="pub__type">Journal</span>
+          <h3>Bulletin of the Deccan College Research Institute</h3>
+          <p>A peer-reviewed journal of archaeology, indology and linguistics, in print since 1939.</p>
+        </article>
+        <article class="pub reveal" style="--d:.06s">
+          <span class="pub__type">Series</span>
+          <h3>Deccan College Monograph Series</h3>
+          <p>Definitive site reports, including the multi-volume Inamgaon excavation record.</p>
+        </article>
+        <article class="pub reveal" style="--d:.12s">
+          <span class="pub__type">Reference</span>
+          <h3>An Encyclopaedic Dictionary of Sanskrit on Historical Principles</h3>
+          <p>The Scriptorium's flagship — one of the largest lexicographic undertakings in the world.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ACHIEVEMENTS ============ -->
+  <section class="section section--brown section--tight" id="achievements">
+    <div class="wrap">
+      <div class="ach-grid">
+        <div class="ach reveal"><span class="ach__n" data-count="210" data-suffix="+">0</span><span class="ach__l">Research projects</span></div>
+        <div class="ach reveal" style="--d:.06s"><span class="ach__n" data-count="204" data-suffix="">0</span><span class="ach__l">Years of legacy</span></div>
+        <div class="ach reveal" style="--d:.12s"><span class="ach__n" data-count="5200" data-suffix="+">0</span><span class="ach__l">Publications</span></div>
+        <div class="ach reveal" style="--d:.18s"><span class="ach__n" data-count="50" data-suffix="+">0</span><span class="ach__l">International collaborations</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EVENTS & CONFERENCES ============ -->
+  <section class="section section--ivory" id="events">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Events & Conferences</p>
+        <h2 class="section-title">The academic calendar</h2>
+      </div>
+      <div class="events">
+        <article class="event reveal">
+          <div class="event__date"><span class="event__d">14</span><span class="event__m">MAR</span></div>
+          <div class="event__body">
+            <span class="event__kind">Conference</span>
+            <h3>South Asian Archaeology Congress</h3>
+            <p>Three days of papers on the prehistory and protohistory of the subcontinent.</p>
+          </div>
+        </article>
+        <article class="event reveal" style="--d:.06s">
+          <div class="event__date"><span class="event__d">02</span><span class="event__m">APR</span></div>
+          <div class="event__body">
+            <span class="event__kind">Workshop</span>
+            <h3>Preventive Conservation Field Workshop</h3>
+            <p>Hands-on documentation and stabilisation of stone and metal artefacts.</p>
+          </div>
+        </article>
+        <article class="event reveal" style="--d:.12s">
+          <div class="event__date"><span class="event__d">19</span><span class="event__m">APR</span></div>
+          <div class="event__body">
+            <span class="event__kind">Seminar</span>
+            <h3>Lexicography & the Digital Manuscript</h3>
+            <p>Methods seminar from the Sanskrit Dictionary Project's digital wing.</p>
+          </div>
+        </article>
+        <article class="event reveal" style="--d:.18s">
+          <div class="event__date"><span class="event__d">07</span><span class="event__m">MAY</span></div>
+          <div class="event__body">
+            <span class="event__kind">Guest Lecture</span>
+            <h3>Reading Landscapes: Survey Archaeology Today</h3>
+            <p>A visiting scholar on remote-sensing and legacy field data.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section section--sand" id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Student & Alumni Voices</p>
+        <h2 class="section-title">From the trench and the archive</h2>
+      </div>
+      <div class="slider" id="slider">
+        <div class="slider__track" id="sliderTrack">
+          <blockquote class="quote">
+            <p>“My first field season at a Deccan site changed how I read a landscape. Here the discipline
+               is taught by people who are still excavating.”</p>
+            <footer><strong>Ananya Rao</strong><span>M.A. Archaeology · 2023</span></footer>
+          </blockquote>
+          <blockquote class="quote">
+            <p>“Working inside the Scriptorium, with manuscripts and a dictionary a century in the making,
+               is a privilege no other institution could offer.”</p>
+            <footer><strong>Vikram Joshi</strong><span>Ph.D. Sanskrit Lexicography</span></footer>
+          </blockquote>
+          <blockquote class="quote">
+            <p>“The conservation lab gave me practical skills I use every day at a national museum. The
+               training is rigorous and deeply hands-on.”</p>
+            <footer><strong>Meera Nair</strong><span>Certificate, Heritage Conservation</span></footer>
+          </blockquote>
+        </div>
+        <div class="slider__dots" id="sliderDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ADMISSION ============ -->
+  <section class="section section--brown" id="admission">
+    <div class="wrap">
+      <div class="section-head section-head--light">
+        <p class="eyebrow eyebrow--light">Admissions</p>
+        <h2 class="section-title">Join the Institute</h2>
+        <p class="section-lead">A clear, four-step path from application to enrolment.</p>
+      </div>
+
+      <div class="admit">
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__n">01</span>
+            <div><h3>Choose your programme</h3><p>Select a Masters, doctoral, certificate or fellowship track aligned with your goals.</p></div>
+          </li>
+          <li class="step reveal" style="--d:.06s">
+            <span class="step__n">02</span>
+            <div><h3>Check eligibility</h3><p>A relevant bachelor's or master's degree; entrance test / NET for research programmes.</p></div>
+          </li>
+          <li class="step reveal" style="--d:.12s">
+            <span class="step__n">03</span>
+            <div><h3>Apply online</h3><p>Submit transcripts, a statement of purpose and, for research, a short proposal.</p></div>
+          </li>
+          <li class="step reveal" style="--d:.18s">
+            <span class="step__n">04</span>
+            <div><h3>Interview & enrol</h3><p>Shortlisted candidates are interviewed by the department; offers follow within weeks.</p></div>
+          </li>
+        </ol>
+
+        <aside class="dates reveal">
+          <h3>Important dates</h3>
+          <ul>
+            <li><span>Applications open</span><strong>1 May</strong></li>
+            <li><span>Deadline (Masters)</span><strong>30 Jun</strong></li>
+            <li><span>Entrance test</span><strong>18 Jul</strong></li>
+            <li><span>Interviews</span><strong>Aug</strong></li>
+            <li><span>Session begins</span><strong>Sep</strong></li>
+          </ul>
+          <a href="#contact" class="btn btn--gold btn--block">Start your application</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VIRTUAL HERITAGE EXPERIENCE (signature) ============ -->
+  <section class="section section--vault" id="virtual">
+    <div class="vault__bg" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="section-head section-head--light">
+        <p class="eyebrow eyebrow--light">Virtual Heritage Experience</p>
+        <h2 class="section-title">Examine an artefact</h2>
+        <p class="section-lead">A guided, 3D-inspired look at a signature object. Hover or tap the markers to
+          reveal what the excavators recorded.</p>
+      </div>
+
+      <div class="vault">
+        <div class="artifact-stage" id="artifactStage">
+          <div class="artifact-glow" aria-hidden="true"></div>
+          <div class="artifact-pedestal" id="artifactTilt">
+            <img alt="Featured artefact — painted ceremonial vessel" src="https://images.unsplash.com/photo-1591456983933-9b3d1d5e8b8f?auto=format&fit=crop&w=800&q=80"/>
+            <button class="hotspot" style="left:30%;top:28%" data-h="0"><span></span></button>
+            <button class="hotspot" style="left:66%;top:44%" data-h="1"><span></span></button>
+            <button class="hotspot" style="left:48%;top:72%" data-h="2"><span></span></button>
+          </div>
+          <div class="artifact-base" aria-hidden="true"></div>
+        </div>
+
+        <div class="vault__info">
+          <p class="vault__catalogue">CATALOGUE · POT-041</p>
+          <h3 id="vaultTitle">Painted ceremonial vessel</h3>
+          <p id="vaultText">A wheel-thrown vessel with fugitive red-and-black decoration, recovered from a
+            Chalcolithic occupation layer. Hover a marker to inspect a feature.</p>
+          <dl class="vault__facts">
+            <div><dt>Period</dt><dd>Chalcolithic · c. 1600–1400 BCE</dd></div>
+            <div><dt>Site</dt><dd>Inamgaon, Bhima valley</dd></div>
+            <div><dt>Material</dt><dd>Fired clay, mineral pigment</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="section section--ivory" id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Gallery</p>
+        <h2 class="section-title">The Institute in pictures</h2>
+      </div>
+      <div class="filters" id="galleryFilters">
+        <button class="chip is-on" data-filter="all">All</button>
+        <button class="chip" data-filter="campus">Campus</button>
+        <button class="chip" data-filter="excavation">Excavation</button>
+        <button class="chip" data-filter="research">Research</button>
+        <button class="chip" data-filter="museum">Museum</button>
+      </div>
+      <div class="gallery" id="galleryGrid">
+        <a class="gtile reveal" data-cat="campus" data-lb data-caption="Campus architecture"><img loading="lazy" alt="Campus" src="https://images.unsplash.com/photo-1607237138185-eedd9c632b0b?auto=format&fit=crop&w=700&q=80"/></a>
+        <a class="gtile reveal" data-cat="excavation" data-lb data-caption="Excavation trench" style="--d:.05s"><img loading="lazy" alt="Excavation" src="https://images.unsplash.com/photo-1599940824399-b87987ceb72a?auto=format&fit=crop&w=700&q=80"/></a>
+        <a class="gtile reveal" data-cat="museum" data-lb data-caption="Museum object" style="--d:.1s"><img loading="lazy" alt="Museum" src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=700&q=80"/></a>
+        <a class="gtile reveal" data-cat="research" data-lb data-caption="Research lab" style="--d:.15s"><img loading="lazy" alt="Research" src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=700&q=80"/></a>
+        <a class="gtile reveal" data-cat="excavation" data-lb data-caption="Field survey" style="--d:.2s"><img loading="lazy" alt="Field survey" src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=700&q=80"/></a>
+        <a class="gtile reveal" data-cat="campus" data-lb data-caption="Library interior" style="--d:.25s"><img loading="lazy" alt="Library" src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=700&q=80"/></a>
+        <a class="gtile reveal" data-cat="museum" data-lb data-caption="Manuscript" style="--d:.3s"><img loading="lazy" alt="Manuscript" src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=700&q=80"/></a>
+        <a class="gtile reveal" data-cat="research" data-lb data-caption="Conservation work" style="--d:.35s"><img loading="lazy" alt="Conservation" src="https://images.unsplash.com/photo-1544967082-d9d25d867d66?auto=format&fit=crop&w=700&q=80"/></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section--sand" id="faq">
+    <div class="wrap wrap--narrow">
+      <div class="section-head">
+        <p class="eyebrow">Frequently Asked</p>
+        <h2 class="section-title">Questions, answered</h2>
+      </div>
+      <div class="accordion" id="accordion">
+        <div class="acc">
+          <button class="acc__q" aria-expanded="false">When do admissions open, and how do I apply?<span class="acc__ic">+</span></button>
+          <div class="acc__a"><p>Applications typically open on 1 May each year. You apply online with your transcripts, a statement of purpose and — for research programmes — a short proposal. See the Admissions section for the full calendar.</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc__q" aria-expanded="false">Do research programmes require an entrance test?<span class="acc__ic">+</span></button>
+          <div class="acc__a"><p>Yes. Doctoral admission requires a relevant master's degree and a qualifying score in the entrance test or UGC-NET, followed by a departmental interview.</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc__q" aria-expanded="false">Is fieldwork part of the archaeology courses?<span class="acc__ic">+</span></button>
+          <div class="acc__a"><p>Every archaeology programme includes supervised excavation or survey. Masters students complete at least one field season at an active Deccan site.</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc__q" aria-expanded="false">Are fellowships funded?<span class="acc__ic">+</span></button>
+          <div class="acc__a"><p>Post-doctoral and select field fellowships carry a stipend and a research grant, including a dedicated fieldwork budget. Terms are announced with each call.</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc__q" aria-expanded="false">What facilities can students use?<span class="acc__ic">+</span></button>
+          <div class="acc__a"><p>The Institute offers a heritage research library, dating and materials laboratories, a teaching museum, the Scriptorium and access to active excavation seasons.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section--charcoal" id="contact">
+    <div class="wrap">
+      <div class="section-head section-head--light">
+        <p class="eyebrow eyebrow--light">Contact</p>
+        <h2 class="section-title">Reach the Institute</h2>
+      </div>
+      <div class="contact">
+        <form class="cform" id="contactForm" novalidate>
+          <div class="field"><label for="cname">Name</label><input id="cname" name="name" type="text" required placeholder="Your full name"/></div>
+          <div class="field"><label for="cemail">Email</label><input id="cemail" name="email" type="email" required placeholder="you@example.com"/></div>
+          <div class="field"><label for="csub">Subject</label><input id="csub" name="subject" type="text" placeholder="Admissions, research, collaboration…"/></div>
+          <div class="field"><label for="cmsg">Message</label><textarea id="cmsg" name="message" rows="5" required placeholder="How can we help?"></textarea></div>
+          <button type="submit" class="btn btn--gold">Send message</button>
+          <p class="cform__note" id="formNote" role="status"></p>
+        </form>
+
+        <aside class="cinfo">
+          <div class="map-placeholder" aria-label="Map location placeholder">
+            <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 12c-12 0-21 9-21 21 0 15 21 43 21 43s21-28 21-43c0-12-9-21-21-21z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="50" cy="33" r="7" fill="currentColor"/></svg>
+            <span>Yerawada, Pune — Maharashtra 411006</span>
+          </div>
+          <ul class="cinfo__list">
+            <li><span>Email</span><a href="mailto:info@deccancollege.ac.in">info@deccancollege.ac.in</a></li>
+            <li><span>Phone</span><a href="tel:+912026513204">+91 20 2651 3204</a></li>
+            <li><span>Office hours</span><strong>Mon–Fri · 10:00–17:00 IST</strong></li>
+          </ul>
+          <div class="socials" aria-label="Social media">
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 9h3V6h-3c-2 0-3 1-3 3v2H9v3h2v6h3v-6h2.5l.5-3H14v-1c0-.6.3-1 1-1z" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24"><path d="M21 6c-.7.3-1.4.5-2.2.6.8-.5 1.4-1.2 1.7-2.1-.8.5-1.6.8-2.5 1a3.8 3.8 0 00-6.6 2.6c0 .3 0 .6.1.8A10.8 10.8 0 014 5.1a3.8 3.8 0 001.2 5.1c-.6 0-1.2-.2-1.7-.5v.1c0 1.9 1.3 3.4 3.1 3.8-.6.1-1.2.2-1.8.1a3.8 3.8 0 003.6 2.6A7.7 7.7 0 013 18.6 10.9 10.9 0 008.9 20c7 0 10.9-5.9 10.9-10.9v-.5c.8-.5 1.5-1.2 2-2z" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="7" r="1.2" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11 9.5l4 2.5-4 2.5z" fill="currentColor"/></svg></a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="brand__name">Deccan College</span>
+          <p>Post-Graduate & Research Institute, Pune. Preserving the past, discovering the future since 1821.</p>
+          <form class="news" id="newsForm">
+            <label for="news">Institute newsletter</label>
+            <div class="news__row">
+              <input id="news" type="email" placeholder="Your email" required/>
+              <button class="btn btn--gold" type="submit">Subscribe</button>
+            </div>
+            <p class="news__note" id="newsNote" role="status"></p>
+          </form>
+        </div>
+        <nav class="footer__cols" aria-label="Footer">
+          <div><h4>Quick Links</h4><a href="#about">Legacy</a><a href="#campus">Campus Life</a><a href="#events">Events</a><a href="#faq">FAQ</a></div>
+          <div><h4>Departments</h4><a href="#departments">Archaeology</a><a href="#departments">Linguistics</a><a href="#departments">Sanskrit</a><a href="#departments">Museum Studies</a></div>
+          <div><h4>Research</h4><a href="#research">Excavations</a><a href="#publications">Publications</a><a href="#heritage">Projects</a><a href="#virtual">Virtual Heritage</a></div>
+          <div><h4>Admissions</h4><a href="#programs">Programs</a><a href="#admission">How to apply</a><a href="#admission">Important dates</a><a href="#contact">Contact</a></div>
+        </nav>
+      </div>
+      <div class="footer__base">
+        <p>© <span id="year">2025</span> Deccan College Post-Graduate & Research Institute (Deemed University), Pune.</p>
+        <p>Yerawada, Pune 411006 · Maharashtra · India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- back to top -->
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <!-- lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lbClose" aria-label="Close">✕</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous">‹</button>
+    <figure class="lightbox__stage"><img id="lbImg" alt=""/><figcaption id="lbCap"></figcaption></figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
